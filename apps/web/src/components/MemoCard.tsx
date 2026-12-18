@@ -123,7 +123,7 @@ export const MemoCard = ({
     : t("memoCard.select", { title: memoTitle });
 
   const shouldToggleSelection = (event: MouseEvent<HTMLElement>) =>
-    event.ctrlKey || event.metaKey || event.shiftKey;
+    event.ctrlKey || event.metaKey || event.shiftKey || multiSelectKeyDown;
 
   const clearLongPressTimer = () => {
     if (longPressTimerRef.current === null) {
